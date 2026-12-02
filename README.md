@@ -12,6 +12,16 @@ git clone https://github.com/vishant-art/council ~/.claude/skills/council
 
 Start a new Claude Code session and the skill loads. To use it in one project only, clone it into that project's `.claude/skills/` folder.
 
+## Needs
+
+Nothing to install.
+
+## First run
+
+In Claude Code, ask a decision question, for example: "Council this: should I add cash on delivery to my store? We get 300 orders a month, all prepaid."
+
+You should see five short labelled views (Skeptic, Optimist, Operator, Contrarian, Advisor), then a one-word verdict (Go, No-Go or Needs More Info) and one next step. It all fits on one screen.
+
 ## Inside
 
 - `SKILL.md`: the method and the rules, with the reason for each.
